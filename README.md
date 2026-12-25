@@ -53,6 +53,7 @@ This repository serves as an educational and technical resource for security res
 ### Agentic & Tool-Use Exploits
 
 - [CVE-2023-36258 (LangChain RCE)](https://nvd.nist.gov/vuln/detail/cve-2023-36258) - Vulnerability analysis of arbitrary code execution vectors arising from unsafe experimental tool evaluation in LangChain.
+- [CVE-2026-33068 (Claude Code Workspace Trust Bypass)](https://github.com/anthropics/claude-code/security/advisories/GHSA-mmgp-wc2j-qcv7) - Anthropic advisory for a workspace trust confirmation flaw in Claude Code, fixed in version 2.1.53.
 - [InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated LLM Agents](https://arxiv.org/abs/2403.02691) - Benchmark and evaluation dataset by UIUC Kang Lab assessing agent vulnerability to indirect prompt injections across tool invocations.
 - [PoisonedRAG: Knowledge Corruption Attacks on Retrieval-Augmented Generation](https://arxiv.org/abs/2402.07867) - Research introducing targeted knowledge poisoning attacks against RAG vector stores to manipulate downstream responses.
 - [PortSwigger: Web LLM Attacks & Tool Hijacking](https://portswigger.net/web-security/llm-attacks) - Security analysis and methodology demonstrating SSRF, data exfiltration, and unauthorized action execution via LLM tool calling.
