@@ -81,6 +81,8 @@ This repository serves as an educational and technical resource for security res
 
 ### System Prompt Hardening & Architecture
 
+- [AI Agent and MCP Security](https://owasp.github.io/DevSecOpsGuideline/2-Process/2-2-Develop/2-2-5-AI-Agent-and-MCP-Security/) - OWASP DevSecOps guidance for securing coding agents and MCP servers through isolated execution, scoped credentials, and least privilege.
+- [AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) - OWASP guidance for securing tool-using AI agents through per-tool permissions, authorization checks before execution, and human approval for high-impact actions.
 - [Dual-LLM Security Pattern](https://simonwillison.net/2023/Apr/25/dual-llm-pattern/) - Architectural design pattern separating untrusted data processing (unprivileged model) from decision execution (privileged model).
 - [Instruction Hierarchy (OpenAI Research)](https://arxiv.org/abs/2404.13208) - Defensive framework for training models to prioritize privileged system instructions over unprivileged user or third-party context.
 - [Prompt Engineering Adversarial Risks & Delimiters](https://www.promptingguide.ai/risks/adversarial) - Engineering guide on mitigating prompt injection and jailbreaking using delimiter framing and structural constraints.
