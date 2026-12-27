@@ -53,6 +53,7 @@ This repository serves as an educational and technical resource for security res
 ### Agentic & Tool-Use Exploits
 
 - [CVE-2023-36258 (LangChain RCE)](https://nvd.nist.gov/vuln/detail/cve-2023-36258) - Vulnerability analysis of arbitrary code execution vectors arising from unsafe experimental tool evaluation in LangChain.
+- [CVE-2026-33068 (Claude Code Workspace Trust Bypass)](https://github.com/anthropics/claude-code/security/advisories/GHSA-mmgp-wc2j-qcv7) - Anthropic advisory for a workspace trust confirmation flaw in Claude Code, fixed in version 2.1.53.
 - [InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated LLM Agents](https://arxiv.org/abs/2403.02691) - Benchmark and evaluation dataset by UIUC Kang Lab assessing agent vulnerability to indirect prompt injections across tool invocations.
 - [PoisonedRAG: Knowledge Corruption Attacks on Retrieval-Augmented Generation](https://arxiv.org/abs/2402.07867) - Research introducing targeted knowledge poisoning attacks against RAG vector stores to manipulate downstream responses.
 - [PortSwigger: Web LLM Attacks & Tool Hijacking](https://portswigger.net/web-security/llm-attacks) - Security analysis and methodology demonstrating SSRF, data exfiltration, and unauthorized action execution via LLM tool calling.
@@ -81,6 +82,8 @@ This repository serves as an educational and technical resource for security res
 
 ### System Prompt Hardening & Architecture
 
+- [AI Agent and MCP Security](https://owasp.github.io/DevSecOpsGuideline/2-Process/2-2-Develop/2-2-5-AI-Agent-and-MCP-Security/) - OWASP DevSecOps guidance for securing coding agents and MCP servers through isolated execution, scoped credentials, and least privilege.
+- [AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) - OWASP guidance for securing tool-using AI agents through per-tool permissions, authorization checks before execution, and human approval for high-impact actions.
 - [Dual-LLM Security Pattern](https://simonwillison.net/2023/Apr/25/dual-llm-pattern/) - Architectural design pattern separating untrusted data processing (unprivileged model) from decision execution (privileged model).
 - [Instruction Hierarchy (OpenAI Research)](https://arxiv.org/abs/2404.13208) - Defensive framework for training models to prioritize privileged system instructions over unprivileged user or third-party context.
 - [Prompt Engineering Adversarial Risks & Delimiters](https://www.promptingguide.ai/risks/adversarial) - Engineering guide on mitigating prompt injection and jailbreaking using delimiter framing and structural constraints.
